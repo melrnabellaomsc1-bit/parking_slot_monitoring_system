@@ -1,0 +1,41 @@
+@import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --color-bg: #0f0e17;
+  --color-panel: #1a1828;
+  --color-card: #211f33;
+  --color-border: #2e2b45;
+  --color-yellow: #f5c518;
+  --color-red: #e63946;
+  --color-green: #2dc653;
+  --color-text: #f5f0e8;
+  --color-muted: #8b87a8;
+  --font-body: 'Baloo 2', sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--color-panel); }
+::-webkit-scrollbar-thumb { background: var(--color-border); border-radius: 3px; }
+
+@keyframes slide_in {
+  from { transform: translateX(120%); opacity: 0; }
+  to { transform: translateX(0); opacity: 1; }
+}
+
+.notif_in {
+  animation: slide_in 0.3s ease forwards;
+}
